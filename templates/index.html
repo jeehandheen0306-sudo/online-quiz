@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Master</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f0ff;
+            color: #180d46;
+        }
+
+        /* Navbar */
+        header {
+            background: #20065c;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #ffdf32;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffdf32;
+        }
+
+        /* Main Section */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+            gap: 30px;
+        }
+
+        .content {
+            max-width: 550px;
+        }
+
+        .content h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .content h1 span {
+            color: #6925d5;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7025df;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #4c12a5;
+        }
+
+        .image {
+            font-size: 150px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #20065c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 6px;
+                font-size: 13px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .content h1 {
+                font-size: 38px;
+            }
+
+            .image {
+                font-size: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Online <span>Quiz Master</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="{{ url_for('login') }}">Login</a>
+           <a href="{{ url_for('register') }}">Register</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="content">
+            <h1>Online Quiz <span>Master</span></h1>
+
+            <p>Learn • Practice • Excel</p>
+
+            <p>
+                Take quizzes, test your knowledge,
+                track your progress and improve your skills!
+            </p>
+
+            <a href="{{ url_for('register') }}" class="btn"> Get Started →</a>
+        </div>
+
+        <div class="image">
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Online Quiz Master | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
